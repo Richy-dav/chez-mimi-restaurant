@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+/*Home*/
+.home {
+  width: 100%;
+  height: 400vh;
+  background-color: rgb(255, 255, 255);
+}
+/*Header*/
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 120px; 
+  background: rgb(143, 120, 120);
+}
+.logo h1 {
+  padding-left: 40px;
+  font-size: 2rem;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+}
+.header .logo a {
+  text-decoration: none;
+}
+.header .navigation {
+  list-style: none;
+}
+.header .navigation ul li {
+  display: inline-block;
+  padding:  10px 20px;
+}
+.header .navigation ul li a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+.header .btn{
+  padding: 10px 50px;
+}
+.btn button{
+  padding: 10px 50px;
+  background-color: rosybrown;
+  border: 1px solid rosybrown;
+  border-radius: 10px;
+  color: black;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+}
+/*Main*/
+.hero{
+  text-align: center;
+  padding-top: 100px;
+  background: url("https://i.pinimg.com/736x/8f/57/39/8f57394a0d833f8b570817c1e5c36cf6.jpg");
+  height: calc(100vh - 120px);
+}
+.hero h2{
+  font-size: 3rem;
+  margin-bottom: 20px; 
+}
+.hero p{
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color:black;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/*CATEGORY*/
+.category{
+  text-align: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.category h3{
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.category p{
+  font-size: 1.2rem;
+  color: rgb(75, 74, 74);
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 30px;  
+}
+/*ABOUT*/
+.about{
+  padding: 50px 0px;
+  background-color: rgb(240, 240, 240);
+  margin-right: 20px;
+  height: calc(100vh - 120px);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.about img{
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  margin-left: 9vw;
+}
+.about h3{
+  margin-right: 20px;
+  margin-left: auto;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.about p{
+  font-size: 1.2rem;
+  color:black;
+  width: 50%;
+  margin-left: auto;
+  gap: 20px;
+}
+.about p .main{
+  margin-top: 20px;
+  margin-bottom: 35px;
+}
+/*CONTACT*/
+.contact{
+  text-align: center;
+  padding: 50px 0px;
+  background: rgb(143, 120, 120);
+}
+.contact h3{
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: black;
+  margin-left: 20px;
+  margin-right: auto;
+  text-align: left;
+}
+.contact p{
+  font-size: 1.2rem;
+  color:black;
+  width: 50%;
+  margin-right: auto;
+  gap: 20px;
+}
+.contact-container{
+  margin-top: 30px;
+  padding: 10px 30px;
+  gap: 20px;
+}
+.contact-map{
+  margin-top: 20px;
+  width: 600px;
+  height: 300px;
+  border-radius: 20px;
+  border:  1px solid rosybrown;
+  align-items: right;
+}
+.contact .btn{
+  margin-top: 40px;
+}
+/*footer*/
+.footer{
+  margin-bottom: 5px;
+  width: 100%;
+  height: 100px;
+  background-color: rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+}
+.footer p{
+  color: white;
+  font-size: 1rem;
+}
+.footer .socila-icons li{
+  display: inline-block;
+  padding: 0px 15px;
+  color: aliceblue;
+}
